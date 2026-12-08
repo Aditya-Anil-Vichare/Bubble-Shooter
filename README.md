@@ -36,7 +36,7 @@ NOTE:: Submit Command may or may not be required depending on the file you run.
     
 ## Directories
 	Bubble Shooter
-    	|
+		|
         +-- Linux_MacOS
         |       |
         |       +-- linux_macos_with_enter.c
